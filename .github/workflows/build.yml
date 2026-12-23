@@ -71,7 +71,8 @@ jobs:
     strategy:
       matrix:
         arch:
-          - aarch64_cortex-a53
+          - aarch64_cortex-a53           # gateway (Flint 2)
+          - arm_cortex-a15_neon-vfpv4    # ap1 (R7500v2)
         version:
           - ${{ fromJSON(needs.prepare.outputs.versions)[0] }}
 
